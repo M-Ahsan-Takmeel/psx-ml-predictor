@@ -1,0 +1,14 @@
+# Virtual environment
+.venv/
+
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+
+# Testing and notebooks
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Environment variables and OS artifacts
+.env
+.DS_Store
